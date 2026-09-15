@@ -292,6 +292,27 @@ export default function Careers() {
           </div>
 
           <div className="bg-white p-4 md:p-8 rounded-lg shadow-md">
+            <h2 className="text-xl md:text-2xl font-semibold text-[#003366] mb-4">Part-Time Bond Trader</h2>
+            <p className="text-gray-600 mb-4 text-xs md:text-sm leading-relaxed">
+              EQFI is hiring a part-time bond trader. If you are interested, send your CV to <a href="mailto:dipo@eqfiinvest.com" className="text-[#005a9c] hover:underline">dipo@eqfiinvest.com</a>.
+            </p>
+
+            <h3 className="text-base md:text-lg font-semibold text-[#003366] mb-3">Qualifications</h3>
+            <ul className="text-gray-600 mb-4 list-disc list-inside text-xs md:text-sm">
+              <li>A degree</li>
+              <li>Ability to understand the fixed income market</li>
+            </ul>
+
+            <h3 className="text-base md:text-lg font-semibold text-[#003366] mb-3">Additional Qualifications</h3>
+            <p className="text-gray-600 mb-4 text-xs md:text-sm leading-relaxed">
+              ACI certified or studying for it.
+            </p>
+
+            <h3 className="text-base md:text-lg font-semibold text-[#003366] mb-3">Work Mode</h3>
+            <p className="text-gray-600 text-xs md:text-sm">Remote</p>
+          </div>
+
+          <div className="bg-white p-4 md:p-8 rounded-lg shadow-md">
             <h2 className="text-xl md:text-2xl font-semibold text-[#003366] mb-4">Driver</h2>
             
             <h3 className="text-base md:text-lg font-semibold text-[#003366] mb-3">Overview</h3>
