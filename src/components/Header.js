@@ -141,7 +141,7 @@ export default function Header() {
             {/* Bottom Info in Mobile Menu */}
               <div className="mt-auto text-gray-400 text-xs sm:text-sm pt-6 sm:pt-8">
                 <p className="mb-2">EQFI Global Offices</p>
-              <p className="text-amber-500">Contact: +234 906 485 2460</p>
+              <p className="text-amber-500">Contact: 09136002239</p>
             </div>
           </motion.div>
         )}
